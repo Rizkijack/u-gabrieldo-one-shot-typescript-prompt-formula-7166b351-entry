@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+sessions/
+transcripts.tar.gz
+.env
+credentials
+makefun-keypair.json
